@@ -1,0 +1,40 @@
+Below is an **instructions.txt** style guide for setting up the required libraries for your project:
+
+***
+
+# Instructions for Required Libraries
+
+1. **LGoodDatePicker-11.2.1.jar**  
+   - Download and add this library for modern date/time selection widgets.  
+   - Place the JAR in your project’s library folder and add it to the build path.
+
+2. **commons-csv-1.10.0.jar**  
+   - Required for reading and writing CSV files, useful for report exports/imports.  
+   - Download the JAR and add it to your referenced libraries.
+
+3. **flatlaf-3.4.1.jar**  
+   - Enables a sleek, modern look-and-feel (light and dark modes) for your Java Swing UI.  
+   - Download from the official site, then include in build path to activate FlatLaf themes.
+
+4. **jfreechart-1.5.4.jar**  
+   - Needed for generating charts/statistics within the application.  
+   - Add the JAR to display appointment statistics and analytics features.
+
+5. **mysql-connector-j-9.4.0.jar**  
+   - Provides JDBC connectivity to MySQL, allowing for secure database operations.  
+   - Download and add to your project for all database management tasks.
+
+6. **openpdf-1.3.30.jar**  
+   - Used for generating and handling PDF documents, such as patient receipts or medical reports.  
+   - Include in the build path for report exporting functionality.
+
+***
+
+**Setup Tips:**
+- Place all JAR files inside your project’s library folder.
+- In your IDE (like VSCode, IntelliJ, or Eclipse), right-click "Referenced Libraries" and add each JAR to the build path.
+- Ensure you are using Java 17 or compatible version for maximum feature support.
+- Rebuild the project after adding libraries to avoid runtime errors.
+
+***
+# Gallary 
